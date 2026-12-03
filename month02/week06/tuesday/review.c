@@ -24,10 +24,10 @@ int count_even(int arr[], int size) {
 //digit_sum
 int digit_sum(int n) {
     if(n < 0)
-        n= -n;
-    int sum=0;
-    for(; n>0; n=n/10){
-        sum= sum + n %10;
+        n = -n;
+    int sum = 0;
+    for(; n > 0; n = n / 10){
+        sum = sum + n % 10;
     }
     return sum;
    }

@@ -8,8 +8,8 @@ int main(void){
     printf("%c\n", word[0]);
     word[0] ='b';
     printf("%s\n", word);
-    char a[]= "hi";
-    char b[]= "hi";
+    char a[] = "hi";
+    char b[] = "hi";
     printf("%d\n", strcmp(a,b) == 0);
     printf("%d\n", strcmp("apple", "banana")<0);
     return 0;

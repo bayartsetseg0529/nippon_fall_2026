@@ -21,6 +21,19 @@ public class Triangle {
         color = "green";
         isVisible = false;
     }
+    public int getHeight() {
+        return height;
+    }
+
+    /** Суурь. */
+    public int getWidth() {
+        return width;
+    }
+
+    /** Суурийг d-ээр өргөсгөнө. */
+    public void makeWider(int d) {
+        changeSize(height, width + d);
+    }
     public void teleport(int newx, int newy) {
         erase();
         xPosition = newx;

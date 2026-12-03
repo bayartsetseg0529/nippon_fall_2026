@@ -12,12 +12,32 @@ public class Circle {
 
     /** Шинэ тойрог: диаметр 60, байрлал (20, 60), цэнхэр. */
     public Circle() {
+        
         diameter = 60;
         xPosition = 20;
         yPosition = 60;
         color = "blue";
         isVisible = false;
+        
     }
+    public void moveTo(int newX, int newY){
+        erase();
+        xPosition =newX;
+        yPosition = newY;
+        draw();
+    }
+    public void moveDiagonal(int distance){
+        erase();
+        xPosition = xPosition + distance;
+        yPosition = yPosition + distance;
+        draw();
+    }
+    public void grow(){
+        erase();
+        diameter = diameter + 20;
+        draw();
+    }
+    
      public double getArea() {
      double radius = diameter / 2.0;
      return 3.14159 * radius * radius;
@@ -116,5 +136,7 @@ public class Circle {
         if (isVisible) {
             Canvas.getCanvas().erase(this);
         }
+
     }
+    
 }

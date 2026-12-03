@@ -19,17 +19,20 @@ int count_above(struct student s[], int size, double limit) {
     }
     return c;
 }
-int totalProject(struct student s[], int size){
-    int total =0;
-    for(int i=0; i<size; i++){
-        total =total +s[i].project;
+int totalProject(struct student s[], int size)
+{
+    int total = 0;
+    for(int i = 0; i < size; i++)
+    {
+        total = total +s[i].project;
     }
     return total;
 }
 int findByName(struct student a[], int n, char name[])
 {
 for (int i = 0; i < n; i++){
-    if(strcmp(a[i].name, name) ==0){
+    if(strcmp(a[i].name, name) == 0)
+    {
         return i;
     }
 }
@@ -42,7 +45,8 @@ int hasStudent(struct student s[], int n, char name[])
 
 }
 
-int main(void){
+int main(void)
+{
     struct student group[6] = {
         {"Aki", 80, 90}, 
         {"Sora", 60, 60},
