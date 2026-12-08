@@ -19,6 +19,7 @@ public class house {
         blueCircle = new Circle();
         yellowCircle = new Circle();
     }
+   
 
     public void draw() {
    

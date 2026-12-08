@@ -1,7 +1,7 @@
 /**
  * Picture — хэд хэдэн дүрснээс бүтсэн зураг: байшин ба нар.
  */
-public class Picture {
+public class House {
     private Square wall;
     private Square window;
     private Triangle roof;
@@ -9,7 +9,7 @@ public class Picture {
     private Circle blueCircle;
 
     /** Зургийн дүрсүүдийг үүсгэнэ (одоохондоо харагдахгүй). */
-    public Picture() {
+    public House() {
         wall = new Square();
         wall.moveHorizontal(-180);
         wall.moveVertical(80);
@@ -41,8 +41,20 @@ public class Picture {
         blueCircle.changeColor("blue");
         
     }
+    public void setNight() {
+        wall.changeColor("gray");
+        window.changeColor("yellow");
+        roof.changeColor("black");
+        sun.makeInvisible();
+    }
+    public void setDay() {
+        wall.changeColor("red");
+        window.changeColor("black");
+        roof.changeColor("green");
+        sun.makeVisible();
+    }
 
-    /** Бүх дүрсийг харуулна. */
+
     public void draw() {
         wall.makeVisible();
         window.makeVisible();

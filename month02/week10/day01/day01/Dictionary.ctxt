@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=Dictionary
+comment0.text=\n\ Write\ a\ description\ of\ class\ Dictionary\ here.\n\n\ @author\ (your\ name)\n\ @version\ (a\ version\ number\ or\ a\ date)\n
+comment1.params=
+comment1.target=Dictionary()
+comment2.params=sentence
+comment2.target=void\ add(java.lang.String)
+comment3.params=word
+comment3.target=int\ count0f(java.lang.String)
+comment4.params=
+comment4.target=int\ distinctWords()
+comment5.params=
+comment5.target=int\ totalWords()
+numComments=6
