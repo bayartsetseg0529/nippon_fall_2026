@@ -26,8 +26,8 @@ public class InventoryManagerTest
     public void testsellItemSuccess()
     {
         InventoryManager inv = new InventoryManager();
-        inv.restockItem("Үзэг", 6);
-        assertTrue(inv.sellItem("Үзэг", 7));
+        inv.restockItem("Үзэг", 8);
+        assertTrue(inv.sellItem("Үзэг", 3));
         assertEquals(5, inv.checkStock("Үзэг"));
     }
 
