@@ -1,5 +1,0 @@
-#BlueJ class context
-comment0.target=SingleLineWriter
-comment1.params=filePath\ text
-comment1.target=boolean\ writeRow(java.lang.String,\ java.lang.String)
-numComments=2
